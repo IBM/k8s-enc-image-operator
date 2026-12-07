@@ -72,7 +72,7 @@ jobs:
     - name: Set up Helm
       uses: azure/setup-helm@v5.1.0
       with:
-        version: v4.3.2
+        version: v4.3.3
 
     # The clusters themselves are created by the test script, as they need a
     # specific configuration for pulling encrypted images.
